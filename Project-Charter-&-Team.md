@@ -19,5 +19,5 @@
 * **🎨 Frontend Developer:** សៅ បញ្ញា
   * **ភារកិច្ច:** សាងសង់ User Interface (UI/UX) សម្រាប់មុខងារ Login, File Upload, Dashboard និងការបង្ហាញលទ្ធផលពិន្ទុ និង Feedback ឱ្យងាយស្រួលប្រើប្រាស់។
 
-* **🧪 QA & Dev:** នឿង កក្ដដា
+* **🧪 QA & Dev:** នឹង កក្ដដា
   * **ភារកិច្ច:** ធ្វើតេស្តប្រព័ន្ធ (Binary Pass/Fail Testing) ផ្ទៀងផ្ទាត់ Acceptance Criteria (AC) លើគ្រប់ Ticket និងតាមដានរកកំហុស (Bug Tracking) មុននឹងអនុម័តឱ្យដាក់បញ្ចូលក្នុងប្រព័ន្ធគោល (Main Branch)។
