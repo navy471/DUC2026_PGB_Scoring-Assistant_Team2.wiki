@@ -14,23 +14,3 @@
 
 ```powershell
 .\run-all.ps1
-
-# នៅពេលដែល Script នេះដំណើរការ វានឹងធ្វើការចាប់ផ្ដើមប្រព័ន្ធតាមលំដាប់លំដោយដូចខាងក្រោម៖
-
-🗄️ Supabase Database: ធ្វើការតភ្ជាប់ទៅកាន់ Cloud PostgreSQL ដោយស្វ័យប្រវត្តិ។
-
-⚙️ Backend NestJS: ដំណើរការនៅលើយូនីត Port 3000។
-
-🎨 Frontend Vite: ដំណើរការនៅលើយូនីត Port 5173។
-
----
-
-
-## ៣. ព័ត៌មានគណនីសម្រាប់ចូលប្រើប្រាស់ (Default Login Credentials)
-បន្ទាប់ពីប្រព័ន្ធបើកដំណើរការជោគជ័យ អ្នកអាចចូលទៅកាន់តំណភ្ជាប់ និងប្រើប្រាស់គណនីខាងក្រោមដើម្បីធ្វើតេស្ត៖
-
-URL: http://localhost:5173/login
-
-Email: teacher@example.com
-
-Password: password123(គណនីនេះមានសិទ្ធិជា Administrator / Teacher សម្រាប់គ្រប់គ្រងទិន្នន័យ ស្កេន និងកែប្រែពិន្ទុទាំងអស់)
